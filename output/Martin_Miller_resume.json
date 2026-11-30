@@ -15,7 +15,7 @@
     "text": "Technical Proficiencies"
   },
   {
-    "text": "Languages and markup JavaScript, TypeScript, Python, PHP, Liquid, HTML, CSS/SASS/LESS, XML, JSON, YAML, Bash/ZSH, markdown, Perl, MongoDB, MySQL/MariaDB, SVG, GraphQL, VB Cloud Platforms Azure App Service, Azure DevOps, Digital Ocean, Heroku Frameworks/Libraries Bootstrap, Foundation, Tailwind, Rivet (Indiana University CSS framework), Laravel, Magento, Node.js, React, ACF, Gutenberg, jQuery, d3.js, Highcharts Tools/CLI git CLI, npm, yarn, Bower, Composer, Grunt, Gulp, Webpack, Vite, pip, Axios, Express, Bluebird, sed, awk, scp, rsync, ssh, vi, grep, cron, etc., Shopify CLI and APIs, WP-CLI, GitHub Actions, regex, Docker, REST, SOAP Software Adobe Creative Suite, SharePoint, Figma, Jira, GitHub, HubSpot, Salesforce, Marketo, Eloqua, Apache, Nginx, VSCode, GA4, GSC, GTM OS CentOS, Fedora, RHEL, Ubuntu, Debian, Raspbian, MacOS, Windows CMS/EComm WordPress, WooCommerce, Magento, Shopify, Cascade Other Skills SVG, CSS, and JavaScript Animation, a11y/WCAG compliant coding practices, clear communicator, Agile/Scrum"
+    "text": "Languages and markup JavaScript, TypeScript, Python, PHP, Liquid, HTML, CSS/SASS/LESS, XML, JSON, YAML, Bash/ZSH, markdown, Perl, MongoDB, MySQL/MariaDB, SVG, GraphQL, VB Cloud Platforms Azure App Service, Azure DevOps, Digital Ocean, Heroku Frameworks/Libraries Bootstrap, Foundation, Tailwind, Rivet (Indiana University CSS framework), Laravel, Magento, Node.js, React, ACF, Gutenberg, jQuery, d3.js, Highcharts Tools/CLI git CLI, npm, yarn, Bower, Composer, Grunt, Gulp, Webpack, Vite, pip, Axios, Express, Bluebird, sed, awk, scp, rsync, ssh, vi, grep, cron, etc., Shopify CLI and APIs, WP-CLI, Jenkins, Cloudflare Workers, GitHub Actions, regex, Docker, REST, SOAP Software Adobe Creative Suite, SharePoint, Figma, Jira, GitHub, HubSpot, Salesforce, Marketo, Eloqua, Apache, Nginx, VSCode, GA4, GSC, GTM OS CentOS, Fedora, RHEL, Ubuntu, Debian, Raspbian, MacOS, Windows CMS/EComm WordPress, WooCommerce, Magento, Shopify, Cascade Other Skills SVG, CSS, and JavaScript Animation, a11y/WCAG compliant coding practices, clear communicator, Agile/Scrum"
   },
   {
     "text": "Professional Experiences"
@@ -24,105 +24,105 @@
     "text": "March 17, 2025 - September 17, 2025 | Web Developer | Indiana University, Bloomington, Indiana (remote 6 month contract)"
   },
   {
-    "text": "-   Developed bespoke reusable extensions for IU website(s) CMS (Cascade) for frontend display, using Velocity, HTML/CSS, XML, PHP, JavaScript, MS-SDK, MicroSoft Graph API, custom css for Highcharts animations"
+    "text": "- Developed bespoke reusable extensions for IU website(s) CMS (Cascade) for frontend display, using Velocity, HTML/CSS, XML, PHP, JavaScript, MS-SDK, MicroSoft Graph API, custom css for Highcharts animations"
   },
   {
-    "text": "-   Extensions included dynamic data visualization (Highcharts), WordPress blog feeds, SharePoint Lists (Azure MicroSoft Graph API and MS-SDK), LiveWhale Feeds (Calendars), dynamic custom JavaScript filters, and IU-hosted web framework automations"
+    "text": "- Extensions included dynamic data visualization (Highcharts), WordPress blog feeds, SharePoint Lists (Azure MicroSoft Graph API and MS-SDK), LiveWhale Feeds (Calendars), dynamic custom JavaScript filters, and IU-hosted web framework automations"
   },
   {
-    "text": "-   Architected extension components best practices for implementation"
+    "text": "- Architected extension components best practices for implementation"
   },
   {
-    "text": "-   Extensive use of github actions and CI/CD deployment automations"
+    "text": "- Extensive use of github actions and CI/CD deployment automations"
   },
   {
     "text": "April 2022 - September 2024 | Lead Web Developer | Merchology, Plymouth, Minnesota"
   },
   {
-    "text": "-   Custom Shopify theme development for bespoke storefronts, including BouGear"
+    "text": "- Custom Shopify theme development for bespoke storefronts, including BouGear"
   },
   {
-    "text": "-   Extensive usage of the Shopify Storefront and Admin APIs using a GraphQL interface"
+    "text": "- Extensive usage of the Shopify Storefront and Admin APIs using a GraphQL interface"
   },
   {
-    "text": "-   Code maintenance, refactoring, documentation, and debugging. Overall reduction of technical debt"
+    "text": "- Code maintenance, refactoring, documentation, and debugging. Overall reduction of technical debt"
   },
   {
-    "text": "-   Development of new website features and implemented a new UI, which led to an increase in conversions. Developed bespoke SVG and CSS animations for product selection and shipping options"
+    "text": "- Development of new website features and implemented a new UI, which led to an increase in conversions. Developed bespoke SVG and CSS animations for product selection and shipping options"
   },
   {
-    "text": "-   Developer team leadership and management, conducted reviews, stand-ups, and regular 1:1 meetings"
+    "text": "- Developer team leadership and management, conducted reviews, stand-ups, and regular 1:1 meetings"
   },
   {
-    "text": "-   Through website improvements my efforts increased sales efficiency, reduced customer friction, and assisted sales growth from $50M to $72M over a two-year period"
+    "text": "- Through website improvements my efforts increased sales efficiency, reduced customer friction, and assisted sales growth from $50M to $72M over a two-year period"
   },
   {
-    "text": "-   Submitted and completed over 1000 Jira tickets during my tenure at Merchology"
+    "text": "- Submitted and completed over 1000 Jira tickets during my tenure at Merchology"
   },
   {
-    "text": "-   Regular team standups and mentoring of developers"
+    "text": "- Regular team standups and mentoring of developers"
   },
   {
-    "text": "-   Chaired the Giveback Committee, an employee-managed group that coordinated and scheduled volunteer activities for Merchology employees. Collectively we volunteered over 1000 hours in 2023"
+    "text": "- Chaired the Giveback Committee, an employee-managed group that coordinated and scheduled volunteer activities for Merchology employees. Collectively we volunteered over 1000 hours in 2023"
   },
   {
     "text": "March 2020 - February 2022 | Full Stack WordPress Developer | PeTA Foundation and R/West | (2 year-long remote contract roles)"
   },
   {
-    "text": "-   Authored custom WordPress and WooCommerce themes, front- and back-end"
+    "text": "- Authored custom WordPress and WooCommerce themes, front- and back-end"
   },
   {
-    "text": "-   WordPress plugin and theme development, shopify theme development"
+    "text": "- WordPress plugin and theme development, shopify theme development"
   },
   {
-    "text": "-   Deployments using Webistrano and GitHub Actions"
+    "text": "- Deployments using Webistrano and GitHub Actions"
   },
   {
     "text": "June 2019 - February 2020 | Web Developer | Enesco, Eden Prairie, Minnesota (contract role)"
   },
   {
-    "text": "-   Shopify ecommerce theme customization for multiple sites"
+    "text": "- Shopify ecommerce theme customization for multiple sites"
   },
   {
-    "text": "-   PHP development for Shopify API data pipeline to PeopleSoft database. Multiple website maintenance"
+    "text": "- PHP development for Shopify API data pipeline to PeopleSoft database. Multiple website maintenance"
   },
   {
     "text": "April 2016 - February 2019 | Web Developer | Granicus | St.\u00a0Paul, Minnesota"
   },
   {
-    "text": "-   Developed custom themes, custom plugins, frontend redesign and implementation for granicus.com, uk.granicus.com and govloop.com. Client-facing and customer interaction"
+    "text": "- Developed custom themes, custom plugins, frontend redesign and implementation for granicus.com, uk.granicus.com and govloop.com. Client-facing and customer interaction"
   },
   {
-    "text": "-   Authored custom plugins for Eloqua API, Hubspot API, and Marketo API CRM integrations"
+    "text": "- Authored custom plugins for Eloqua API, Hubspot API, and Marketo API CRM integrations"
   },
   {
-    "text": "-   Updated and repaired govloop.com, a 300,000 member buddypress and bbpress WordPress multisite network, including refactoring backend, frontend, plugins, and deployment mechanisms using composer, bower, grunt, SASS, and git post-deploy hooks for production and staging environments"
+    "text": "- Updated and repaired govloop.com, a 300,000 member buddypress and bbpress WordPress multisite network, including refactoring backend, frontend, plugins, and deployment mechanisms using composer, bower, grunt, SASS, and git post-deploy hooks for production and staging environments"
   },
   {
-    "text": "-   Implemented WP-CFM"
+    "text": "- Implemented WP-CFM"
   },
   {
-    "text": "-   Updated server environment for govloop.com to F5-enabled redundant webservers/replicated database servers and job server on a CentOS server cluster"
+    "text": "- Updated server environment for govloop.com to F5-enabled redundant webservers/replicated database servers and job server on a CentOS server cluster"
   },
   {
-    "text": "-   Updated DNS records and SSL certificates as needed"
+    "text": "- Updated DNS records and SSL certificates as needed"
   },
   {
-    "text": "-   Leveraged Marketo to customize front-end forms and landing pages code for the Marketing Department"
+    "text": "- Leveraged Marketo to customize front-end forms and landing pages code for the Marketing Department"
   },
   {
     "text": "June 2012 - March 2016 | WordPress Developer | Mayo Clinic Department of Nursing | Rochester, Minnesota"
   },
   {
-    "text": "-   Responsible for daily website maintenance including frontend and backend code"
+    "text": "- Responsible for daily website maintenance including frontend and backend code"
   },
   {
-    "text": "-   WordPress custom theme and plugin development, API and REST integration with Mayo intranet services (Active Directory, DB/2 databases, .NET and ColdFusion applications)"
+    "text": "- WordPress custom theme and plugin development, API and REST integration with Mayo intranet services (Active Directory, DB/2 databases, .NET and ColdFusion applications)"
   },
   {
-    "text": "-   Server administration including Bash and Python scripting, cronjobs, WP-CLI, and commandline installation of MySQL, PHP, and WordPress"
+    "text": "- Server administration including Bash and Python scripting, cronjobs, WP-CLI, and commandline installation of MySQL, PHP, and WordPress"
   },
   {
-    "text": "-   Mentored junior members in versioning code via git and WordPress development and best practices. WordPress training for website admins and authors"
+    "text": "- Mentored junior members in versioning code via git and WordPress development and best practices. WordPress training for website admins and authors"
   }
 ]
