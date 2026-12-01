@@ -15,7 +15,9 @@ Experienced Full Stack Developer with expertise in crafting innovative solutions
 **Other Skills** SVG, CSS, and JavaScript Animation, a11y/WCAG compliant coding practices, clear communicator, Agile/Scrum  
 
 ### **Professional Experiences**
-#### March 17, 2025 \- September 17, 2025 | Web Developer | [Indiana University](https://iu.edu/), Bloomington, Indiana (remote 6 month contract)
+#### June 2026 \- December 2026 | Senior Software Engineer | [FindLaw.com](https://findlaw.com/), Eagan, Minnesota
+
+#### March 2025 \- September 2025 | Web Developer | [Indiana University](https://iu.edu/), Bloomington, Indiana (remote 6 month contract)
 
 - Developed bespoke reusable extensions for IU website(s) CMS (Cascade) for frontend display, using Velocity, HTML/CSS, XML, PHP, JavaScript, MS-SDK, MicroSoft Graph API, custom css for Highcharts animations
 
