@@ -16,6 +16,9 @@ Experienced Full Stack Developer with expertise in crafting innovative solutions
 
 ### **Professional Experiences**
 #### June 2026 \- December 2026 | Senior Software Engineer | [FindLaw.com](https://findlaw.com/), Eagan, Minnesota
+- Developed and maintained ~6000 multisite WordPress network of attorney websites
+
+-
 
 #### March 2025 \- September 2025 | Web Developer | [Indiana University](https://iu.edu/), Bloomington, Indiana (remote 6 month contract)
 
