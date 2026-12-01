@@ -5,12 +5,12 @@ St. Paul, Minnesota | 651.272.8921 | [milleronic@gmail.com](mailto:milleronic@gm
 Experienced Full Stack Developer with expertise in crafting innovative solutions that drive business growth. Adept at optimizing workflows, enhancing and automating system efficiencies, and delivering high-impact digital experiences, blending technical expertise with a creative approach to problem-solving. Passionate about continuous learning, with a strong ability to think strategically and creatively while maintaining meticulous attention to detail. Skilled, personal communicator and relationship builder who enjoys educating juniors and peers.
 
 ### **Technical Proficiencies**
-**Languages and markup** JavaScript, TypeScript, Python, PHP, Liquid, HTML, CSS/SASS/LESS, XML, JSON, YAML, Bash/ZSH, markdown, Perl, MongoDB, MySQL/MariaDB, SVG, GraphQL, VB\
-**Cloud Platforms** Azure App Service, Azure DevOps, Digital Ocean, Heroku\
+**Languages and markup** JavaScript, TypeScript, Python, PHP, Liquid, HTML, CSS/SASS/LESS, XML, JSON, YAML, Bash/ZSH, markdown, Perl, MongoDB, PostgreSql, MySQL/MariaDB, SVG, GraphQL, VB\
+**Cloud Platforms** Azure App Service, Azure DevOps, Digital Ocean, Render, Heroku\
 **Frameworks/Libraries** Bootstrap, Foundation, Tailwind, Rivet (Indiana University CSS framework), Laravel, Magento, Node.js, React, ACF, Gutenberg, jQuery, d3.js, Highcharts\
 **Tools/CLI** git CLI, npm, yarn, Bower, Composer, Grunt, Gulp, Webpack, Vite, pip, Axios, Express, Bluebird, sed, awk, scp, rsync, ssh, vi, grep, cron, etc., Shopify CLI and APIs, WP-CLI, Jenkins, Cloudflare Workers, GitHub Actions, regex, Docker, REST, SOAP\
 **Software** Adobe Creative Suite, SharePoint, Figma, Jira, GitHub, HubSpot, Salesforce, Marketo, Eloqua, Apache, Nginx, VSCode, GA4, GSC, GTM\
-**OS** CentOS, Fedora, RHEL, Ubuntu, Debian, Raspbian, MacOS, Windows\
+**OS** CentOS, Fedora, RHEL, Ubuntu, Debian, Raspbian, MacOS, Windows, WSL\
 **CMS/EComm** WordPress, WooCommerce, Magento, Shopify, Cascade\
 **Other Skills** SVG, CSS, and JavaScript Animation, a11y/WCAG compliant coding practices, clear communicator, Agile/Scrum  
 
