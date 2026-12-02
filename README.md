@@ -6,9 +6,9 @@ Experienced Full Stack Developer with expertise in crafting innovative solutions
 
 ### **Technical Proficiencies**
 **Languages and markup** JavaScript, TypeScript, Python, PHP, Liquid, HTML, CSS/SASS/LESS, XML, JSON, YAML, Bash/ZSH, markdown, Perl, MongoDB, PostgreSql, MySQL/MariaDB, SVG, GraphQL, VB\
-**Cloud Platforms** Azure App Service, Azure DevOps, Digital Ocean, Render, Heroku\
+**Cloud Platforms** Azure App Service, Azure DevOps, Digital Ocean, Render, Pantheon, Heroku\
 **Frameworks/Libraries** Bootstrap, Foundation, Tailwind, Rivet (Indiana University CSS framework), Laravel, Magento, Node.js, React, ACF, Gutenberg, jQuery, d3.js, Highcharts\
-**Tools/CLI** git CLI, npm, yarn, Bower, Composer, Grunt, Gulp, Webpack, Vite, pip, Axios, Express, Bluebird, sed, awk, scp, rsync, ssh, vi, grep, cron, etc., Shopify CLI and APIs, WP-CLI, Jenkins, Cloudflare Workers, GitHub Actions, regex, Docker, Pantheon, REST, SOAP\
+**Tools/CLI** git CLI, npm, yarn, Bower, Composer, Grunt, Gulp, Webpack, Vite, pip, Axios, Express, Bluebird, sed, awk, scp, rsync, ssh, vi, grep, cron, etc., Shopify CLI and APIs, WP-CLI, Jenkins, Cloudflare Workers, GitHub Actions, regex, Docker, REST, SOAP\
 **Software** Adobe Creative Suite, SharePoint, Figma, Jira, GitHub, HubSpot, Salesforce, Marketo, Eloqua, Apache, Nginx, VSCode, GA4, GSC, GTM\
 **OS** CentOS, Fedora, RHEL, Ubuntu, Debian, Raspbian, MacOS, Windows, WSL\
 **CMS/EComm** WordPress, WooCommerce, Magento, Shopify, Cascade\
