@@ -30,6 +30,9 @@
     "text": "- WP-CLI scripting, bash scripting, Jenkins, jMeter, local, Dev, QA, Stage, and Prod environments"
   },
   {
+    "text": "- Assisted in migration of entire stack from WP Engine to internal server network"
+  },
+  {
     "text": "March 2025 - September 2025 | Web Developer | Indiana University, Bloomington, Indiana (remote 6 month contract)"
   },
   {
@@ -39,7 +42,7 @@
     "text": "- Extensions included dynamic data visualization (Highcharts), WordPress blog feeds, SharePoint Lists (Azure MicroSoft Graph API and MS-SDK), LiveWhale Feeds (Calendars), dynamic custom JavaScript filters, and IU-hosted web framework automations"
   },
   {
-    "text": "- Architected extension components best practices for implementation"
+    "text": "- Architected extension components with best practices for implementation"
   },
   {
     "text": "- Extensive use of github actions and CI/CD deployment automations"
