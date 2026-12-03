@@ -20,13 +20,15 @@ Experienced Full Stack Developer with expertise in crafting innovative solutions
 
 - WP-CLI scripting, bash scripting, Jenkins, jMeter, local, Dev, QA, Stage, and Prod environments
 
+- Assisted in migration of entire stack from WP Engine to internal server network
+
 #### March 2025 \- September 2025 | Web Developer | [Indiana University](https://iu.edu/), Bloomington, Indiana (remote 6 month contract)
 
 - Developed bespoke reusable extensions for IU website(s) CMS (Cascade) for frontend display, using Velocity, HTML/CSS, XML, PHP, JavaScript, MS-SDK, MicroSoft Graph API, custom css for Highcharts animations
 
 - Extensions included dynamic data visualization (Highcharts), WordPress blog feeds, SharePoint Lists (Azure MicroSoft Graph API and MS-SDK), LiveWhale Feeds (Calendars), dynamic custom JavaScript filters, and IU-hosted web framework automations
   
-- Architected extension components best practices for implementation
+- Architected extension components with best practices for implementation
 
 - Extensive use of github actions and CI/CD deployment automations
 
